@@ -1,0 +1,174 @@
+/* ---------- Base ---------- */
+*{
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    background-color: #130031;
+    color: #ffffffb0;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main{
+    flex: 1;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px 30px;
+}
+h2, h3{
+    color: #ffffffd9;
+}
+a{
+    color: #64c4af;
+}
+
+/* ---------- Header and navigation ---------- */
+.title{
+    text-align: center;
+    color: #64c4af;
+    text-shadow: 1px 1px 10px #ffffff77;
+    margin: 20px 0;
+}
+.navbar ul{
+    list-style-type: none;
+    background-color: #230b49;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    border-top: 3px solid #2420205d;
+    border-bottom: 3px solid #2420205d;
+}
+.navbar > ul > li{
+    position: relative;
+}
+.navbar a{
+    padding: 12px 20px;
+    text-decoration: none;
+    display: block;
+    color: #ffffffb0;
+}
+.navbar a:hover{
+    background-color: #19023d;
+    color: white;
+}
+.dropdown button{
+    background-color: #230b49;
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    cursor: pointer;
+}
+.dropdown-content{
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: #230b49;
+    min-width: 170px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    z-index: 10;
+}
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+/* ---------- Clubs grid ---------- */
+.clubs-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 18px;
+    padding: 18px;
+    border: 2px solid #070606;
+    border-radius: 20px;
+    background-color: #1a0640;
+}
+.club{
+    background-color: #230b49;
+    border: 2px solid #070606;
+    border-radius: 14px;
+    padding: 14px 10px;
+    text-align: center;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+.club:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.4);
+}
+.club a{
+    text-decoration: none;
+    color: #ffffffd9;
+}
+.club img{
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.club h5{
+    margin: 10px 0}
+.Join,.postBtn{
+    background-color: #64c4af;
+    color: #130031;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 16px;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+.Join.joined{
+    background-color: #553785;
+    color: white;
+}
+.post-form textarea{
+    width: 100%;
+    max-width: 500px;
+    padding: 8px;
+    border-radius: 6px;
+    background-color: #230b49;
+    color: white;
+    border: 1px solid #553785;
+}
+.post{
+    border: 2px solid #070606;
+    border-radius: 10px;
+    padding: 8px 16px;
+    margin: 10px 0;
+    background-color: #230b49;
+}
+.post small{
+    color: #ffffff5d;
+    margin-left: 8px;
+}
+main{
+    padding: 0 20px;
+}
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form textarea{
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #553785;
+    background-color: #230b49;
+    color: white;
+    width: 100%;
+    max-width: 360px;
+}
+.club-image{
+    max-width   :100px ;
+    max-height  :100px;
+}
+form input[type="datetime-local"]{
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #553785;
+    background-color: #230b49;
+    color: white;
+}
+.footer{
+    justify-self: center;
+}
